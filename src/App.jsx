@@ -39,13 +39,13 @@ function App() {
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
       </nav>
-      <button onClick={toggleValue}>check toggle</button>
+      {/* <button onClick={toggleValue}>check toggle</button>
       {value && <h1>Value is true</h1>}
       <button onClick={() => toggleValue2('raja')}>check toggle2</button>
       {value2 && <h1>Value2 is {value2}</h1>}
       <div>React me</div>
       <Skills />
-      <User getUser={getUser} onClick={getUserValue} name="raja" value="some value" />
+      <User getUser={getUser} onClick={getUserValue} name="raja" value="some value" /> */}
       {/* <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
@@ -152,7 +152,7 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section> */}
-      <div style={{ backgroundColor: 'yellow', padding: '20px' }}>
+      {/* <div style={{ backgroundColor: 'yellow', padding: '20px' }}>
         <SubjectContext.Provider value={subject} >
           <select onChange={(e) => setSubject(e.target.value)}>
             <option value="Maths">Maths</option>
@@ -162,11 +162,12 @@ function App() {
           <button onClick={() => setSubject("")}>Clear Subject</button>
           <h3>This is App component</h3>
           <College />
+          
         </SubjectContext.Provider>
         <FamilyContext value={FamilyContext._currentValue}>
           <GrandParent />
         </FamilyContext>
-      </div>
+      </div> */}
     </>
   )
 }
